@@ -1,0 +1,1 @@
+Java aplication for managing sport events.
