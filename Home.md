@@ -1,7 +1,7 @@
 Welcome to the SportEventManager wiki!
-#Use cas diagram
+# Use case diagram
 ![use case diagram]
-
-#Class diagram
 (https://raw.githubusercontent.com/jiritobias/SportEventManager/master/UML/img/use_case_diagram.png)
+
+# Class diagram
 ![class diagram](https://raw.githubusercontent.com/jiritobias/SportEventManager/master/UML/img/class_diagram.png)
