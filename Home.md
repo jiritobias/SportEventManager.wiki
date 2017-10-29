@@ -1,7 +1,1 @@
-Welcome to the SportEventManager wiki!
-
-# Use case diagram
-![use case diagram](https://raw.githubusercontent.com/jiritobias/SportEventManager/master/UML/img/use_case_diagram.png)
-
-# Class diagram
-![class diagram](https://raw.githubusercontent.com/jiritobias/SportEventManager/master/UML/img/class_diagram.png)
+Sport Event Manager is a system allowing sportsmen to sign up for a sporting event. Let's take an example. Consider a system for registration of swimmers in a swimming competition. The system will store the details about the competition, individual competitors and their results in the competition. Sportsmen can see in which competition they took part and the results they achieved. The system can handle multiple types of sport simultaneously.
